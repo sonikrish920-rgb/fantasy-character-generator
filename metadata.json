@@ -1,0 +1,8 @@
+{
+  "name": "Fantasy Character Generator",
+  "description": "Offline Fantasy Character Creator that generates unique fantasy characters with names, classes, attributes, gear, and lore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
